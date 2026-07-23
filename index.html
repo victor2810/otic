@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>LUMEN Ótica — Cada detalhe em foco</title>
+<meta name="description" content="LUMEN Ótica: armações de precisão e lentes sob medida. Do teste de vista à entrega em casa.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400;1,6..72,500&family=Space+Grotesk:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><circle cx=%2250%22 cy=%2250%22 r=%2245%22 fill=%22%2316221F%22/><circle cx=%2250%22 cy=%2250%22 r=%2216%22 fill=%22%23EEF1EC%22/></svg>">
+</head>
+<body>
+
+<a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+
+<!-- ===== HEADER ===== -->
+<header class="site-header" id="topo">
+  <div class="wrap header-inner">
+    <a href="#topo" class="logo" aria-label="LUMEN Ótica, página inicial">
+      <span class="logo-mark" aria-hidden="true">
+        <svg viewBox="0 0 40 24" width="34" height="20">
+          <circle cx="10" cy="12" r="9.5" fill="none" stroke="currentColor" stroke-width="2"/>
+          <circle cx="30" cy="12" r="9.5" fill="none" stroke="currentColor" stroke-width="2"/>
+          <line x1="19.5" y1="12" x2="20.5" y2="12" stroke="currentColor" stroke-width="2"/>
+        </svg>
+      </span>
+      <span class="logo-word">LUMEN</span>
+    </a>
+
+    <nav class="main-nav" id="mainNav" aria-label="Navegação principal">
+      <a href="#colecoes">Coleções</a>
+      <a href="#tecnologia">Tecnologia</a>
+      <a href="#processo">Como funciona</a>
+      <a href="#depoimentos">Depoimentos</a>
+      <a href="#contato">Contato</a>
+    </nav>
+
+    <div class="header-actions">
+      <button class="btn btn-ghost btn-small header-cta-desktop" type="button">Agendar exame</button>
+      <button class="icon-btn cart-btn" type="button" aria-label="Ver sacola de compras" id="cartBtn">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M6 8h12l-1 12H7L6 8Z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg>
+        <span class="cart-count" id="cartCount">0</span>
+      </button>
+      <button class="icon-btn nav-toggle" type="button" aria-label="Abrir menu" aria-expanded="false" id="navToggle">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="conteudo">
+
+  <!-- ===== HERO — SIGNATURE: LENTE INTERATIVA ===== -->
+  <section class="hero" aria-label="Introdução">
+    <div class="wrap hero-inner">
+      <div class="hero-copy reveal">
+        <p class="eyebrow">Coleção 2026 · Edição Nítida</p>
+        <h1 class="hero-title">Veja o mundo<br><em>com outra nitidez.</em></h1>
+        <p class="hero-lede">Armações desenhadas com precisão óptica e lentes feitas sob medida para a sua receita — do teste de vista até a porta da sua casa.</p>
+        <div class="hero-actions">
+          <a href="#colecoes" class="btn btn-primary">Explorar coleção</a>
+          <a href="#contato" class="btn btn-ghost">Agendar exame gratuito</a>
+        </div>
+        <p class="hero-hint">↕ arraste a lente ao lado para focar a imagem</p>
+      </div>
+
+      <div class="hero-visual reveal" style="--delay:120ms">
+        <div class="lens-demo" id="lensDemo">
+          <div class="lens-demo-layer lens-demo-blur" aria-hidden="true">
+            <svg viewBox="0 0 400 400" width="100%" height="100%" preserveAspectRatio="xMidYMid slice">
+              <rect width="400" height="400" fill="#dfe4dd"/>
+              <g stroke="#9fae9f" stroke-width="3" fill="none" opacity="0.7">
+                <rect x="40" y="220" width="70" height="140"/>
+                <rect x="130" y="160" width="70" height="200"/>
+                <rect x="220" y="90" width="70" height="270"/>
+                <rect x="310" y="180" width="60" height="180"/>
+              </g>
+              <circle cx="120" cy="70" r="34" fill="#f2d98e" opacity="0.85"/>
+              <text x="200" y="200" text-anchor="middle" font-size="46" font-family="Georgia, serif" fill="#5b665e" opacity="0.7">LUMEN</text>
+            </svg>
+          </div>
+          <div class="lens-demo-layer lens-demo-sharp" id="lensSharp" aria-hidden="true">
+            <svg viewBox="0 0 400 400" width="100%" height="100%" preserveAspectRatio="xMidYMid slice">
+              <rect width="400" height="400" fill="#eef1ec"/>
+              <g stroke="#16221F" stroke-width="1.4" fill="none">
+                <rect x="40" y="220" width="70" height="140"/>
+                <rect x="130" y="160" width="70" height="200"/>
+                <rect x="220" y="90" width="70" height="270"/>
+                <rect x="310" y="180" width="60" height="180"/>
+              </g>
+              <circle cx="120" cy="70" r="34" fill="none" stroke="#be8a3d" stroke-width="2"/>
+              <text x="200" y="200" text-anchor="middle" font-size="46" font-family="'Newsreader', serif" fill="#16221F">LUMEN</text>
+            </svg>
+          </div>
+          <div class="lens-knob" id="lensKnob" role="slider" aria-label="Arraste para focar a imagem" aria-valuemin="0" aria-valuemax="100" aria-valuenow="50" tabindex="0">
+            <span class="lens-knob-ring"></span>
+            <span class="lens-knob-glint"></span>
+          </div>
+        </div>
+        <p class="lens-caption">Fora de foco → em foco. Assim como uma lente certa faz pela sua visão.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FAIXA DE CONFIANÇA ===== -->
+  <section class="trust-strip reveal" aria-label="Diferenciais">
+    <div class="wrap trust-inner">
+      <div class="trust-item">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 12s3.5-7 9-7 9 7 9 7-3.5 7-9 7-9-7-9-7Z"/><circle cx="12" cy="12" r="3"/></svg>
+        <span>Exame de vista gratuito</span>
+      </div>
+      <div class="trust-item">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M21 16V8l-9-5-9 5v8l9 5 9-5Z"/><path d="M3.3 7.5 12 12l8.7-4.5M12 12v9"/></svg>
+        <span>Frete grátis para todo o Brasil</span>
+      </div>
+      <div class="trust-item">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="m4 12 6 6L20 6"/></svg>
+        <span>Provador virtual por 7 dias</span>
+      </div>
+      <div class="trust-item">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 3 4 6v6c0 5 3.5 8 8 9 4.5-1 8-4 8-9V6l-8-3Z"/></svg>
+        <span>2 anos de garantia</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== COLEÇÕES ===== -->
+  <section class="section" id="colecoes" aria-label="Coleções de armações">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <p class="eyebrow">Coleções</p>
+        <h2>Uma armação para cada olhar</h2>
+        <p class="section-lede">Quatro famílias de formato, cada uma resolvendo um jeito diferente de encarar o dia.</p>
+      </div>
+
+      <div class="frame-grid">
+        <article class="frame-card reveal">
+          <div class="frame-art" aria-hidden="true">
+            <svg viewBox="0 0 120 60" width="100%"><circle cx="32" cy="30" r="22" fill="none" stroke="currentColor" stroke-width="3"/><circle cx="88" cy="30" r="22" fill="none" stroke="currentColor" stroke-width="3"/><line x1="54" y1="30" x2="66" y2="30" stroke="currentColor" stroke-width="3"/></svg>
+          </div>
+          <h3>Redonda</h3>
+          <p>Traços suaves que equilibram rostos de linhas mais angulares.</p>
+          <a href="#" class="text-link">Ver modelos →</a>
+        </article>
+
+        <article class="frame-card reveal" style="--delay:80ms">
+          <div class="frame-art" aria-hidden="true">
+            <svg viewBox="0 0 120 60" width="100%"><rect x="10" y="10" width="44" height="38" rx="4" fill="none" stroke="currentColor" stroke-width="3"/><rect x="66" y="10" width="44" height="38" rx="4" fill="none" stroke="currentColor" stroke-width="3"/><line x1="54" y1="28" x2="66" y2="28" stroke="currentColor" stroke-width="3"/></svg>
+          </div>
+          <h3>Geométrica</h3>
+          <p>Linhas retas e atitude urbana para quem gosta de precisão visível.</p>
+          <a href="#" class="text-link">Ver modelos →</a>
+        </article>
+
+        <article class="frame-card reveal" style="--delay:160ms">
+          <div class="frame-art" aria-hidden="true">
+            <svg viewBox="0 0 120 60" width="100%"><path d="M10 34c0-14 12-22 24-16 8 4 8 16 0 18-10 2-24-2-24-2Z" fill="none" stroke="currentColor" stroke-width="3"/><path d="M110 34c0-14-12-22-24-16-8 4-8 16 0 18 10 2 24-2 24-2Z" fill="none" stroke="currentColor" stroke-width="3"/><line x1="52" y1="26" x2="68" y2="26" stroke="currentColor" stroke-width="3"/></svg>
+          </div>
+          <h3>Gatinho</h3>
+          <p>Elegância retrô com um toque contemporâneo nas pontas.</p>
+          <a href="#" class="text-link">Ver modelos →</a>
+        </article>
+
+        <article class="frame-card reveal" style="--delay:240ms">
+          <div class="frame-art" aria-hidden="true">
+            <svg viewBox="0 0 120 60" width="100%"><path d="M8 30c6-14 20-18 26-8 4 6 16 6 20 0 6-10 20-6 26 8" fill="none" stroke="currentColor" stroke-width="3"/><circle cx="32" cy="30" r="18" fill="none" stroke="currentColor" stroke-width="3"/><circle cx="88" cy="30" r="18" fill="none" stroke="currentColor" stroke-width="3"/></svg>
+          </div>
+          <h3>Esportiva</h3>
+          <p>Leve, resistente e firme no rosto — feita para o seu dia inteiro.</p>
+          <a href="#" class="text-link">Ver modelos →</a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== TECNOLOGIA / SPECS ===== -->
+  <section class="section section-dark" id="tecnologia" aria-label="Tecnologia das lentes">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <p class="eyebrow eyebrow-light">Tecnologia da lente</p>
+        <h2 class="light-title">Cada número da sua receita, respeitado</h2>
+        <p class="section-lede light-lede">Montamos a lente a partir da sua receita — não o contrário. Veja o que compõe cada par.</p>
+      </div>
+
+      <div class="spec-chart reveal">
+        <div class="spec-row">
+          <span class="spec-label">Índice de refração</span>
+          <span class="spec-bar"><span class="spec-fill" style="--w:83%"></span></span>
+          <span class="spec-value">1.67</span>
+        </div>
+        <div class="spec-row">
+          <span class="spec-label">Proteção UV</span>
+          <span class="spec-bar"><span class="spec-fill" style="--w:100%"></span></span>
+          <span class="spec-value">100% UVA/UVB</span>
+        </div>
+        <div class="spec-row">
+          <span class="spec-label">Antirreflexo</span>
+          <span class="spec-bar"><span class="spec-fill" style="--w:90%"></span></span>
+          <span class="spec-value">Camada tripla</span>
+        </div>
+        <div class="spec-row">
+          <span class="spec-label">Filtro de luz azul</span>
+          <span class="spec-bar"><span class="spec-fill" style="--w:70%"></span></span>
+          <span class="spec-value">Incluído</span>
+        </div>
+        <div class="spec-row">
+          <span class="spec-label">Peso médio da armação</span>
+          <span class="spec-bar"><span class="spec-fill" style="--w:20%"></span></span>
+          <span class="spec-value">14 g</span>
+        </div>
+        <div class="spec-row">
+          <span class="spec-label">Garantia</span>
+          <span class="spec-bar"><span class="spec-fill" style="--w:60%"></span></span>
+          <span class="spec-value">24 meses</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== COMO FUNCIONA ===== -->
+  <section class="section" id="processo" aria-label="Como funciona">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <p class="eyebrow">Como funciona</p>
+        <h2>Da receita à sua porta, em quatro passos</h2>
+      </div>
+
+      <ol class="process-list">
+        <li class="process-step reveal">
+          <span class="process-num">01</span>
+          <h3>Escolha a armação</h3>
+          <p>Navegue pelas coleções e filtre por formato do rosto, material ou uso.</p>
+        </li>
+        <li class="process-step reveal" style="--delay:80ms">
+          <span class="process-num">02</span>
+          <h3>Envie sua receita</h3>
+          <p>Faça upload do arquivo ou fotografe a receita do seu oftalmologista.</p>
+        </li>
+        <li class="process-step reveal" style="--delay:160ms">
+          <span class="process-num">03</span>
+          <h3>Prove em casa por 7 dias</h3>
+          <p>Receba até três modelos, experimente sem compromisso e devolva o que não ficou.</p>
+        </li>
+        <li class="process-step reveal" style="--delay:240ms">
+          <span class="process-num">04</span>
+          <h3>Lentes montadas e entregues</h3>
+          <p>Nosso laboratório monta as lentes sob medida e envia direto para você.</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- ===== PRODUTOS EM DESTAQUE ===== -->
+  <section class="section" aria-label="Produtos em destaque">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <p class="eyebrow">Destaques</p>
+        <h2>Modelos mais procurados este mês</h2>
+      </div>
+
+      <div class="product-grid" id="productGrid">
+        <!-- product cards injected by script.js -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== DEPOIMENTOS ===== -->
+  <section class="section section-alt" id="depoimentos" aria-label="Depoimentos de clientes">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <p class="eyebrow">Depoimentos</p>
+        <h2>Quem já enxerga diferente</h2>
+      </div>
+
+      <div class="testimonial-grid">
+        <blockquote class="testimonial-card reveal">
+          <p>“Fiz o teste em casa, escolhi a armação errada da primeira vez e trocaram sem burocracia. A lente antirreflexo mudou meu trabalho no computador.”</p>
+          <cite>— Marina T., São Paulo</cite>
+        </blockquote>
+        <blockquote class="testimonial-card reveal" style="--delay:80ms">
+          <p>“Nunca imaginei comprar óculos de grau pela internet. O provador virtual e o prazo de troca me deram segurança para tentar.”</p>
+          <cite>— Diego A., Vitória</cite>
+        </blockquote>
+        <blockquote class="testimonial-card reveal" style="--delay:160ms">
+          <p>“As lentes chegaram na medida certa, com a mesma qualidade da minha ótica de bairro — e por um preço bem mais justo.”</p>
+          <cite>— Fernanda O., Recife</cite>
+        </blockquote>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== NEWSLETTER ===== -->
+  <section class="newsletter reveal" id="contato" aria-label="Cadastro de novidades">
+    <div class="wrap newsletter-inner">
+      <div>
+        <h2>Fique de olho nas novidades</h2>
+        <p>Lançamentos de coleção, dicas de saúde ocular e condições especiais — direto no seu e-mail.</p>
+      </div>
+      <form class="newsletter-form" id="newsletterForm">
+        <label for="newsletterEmail" class="visually-hidden">Seu e-mail</label>
+        <input type="email" id="newsletterEmail" placeholder="seu@email.com" required>
+        <button type="submit" class="btn btn-primary">Quero ver primeiro</button>
+      </form>
+      <p class="newsletter-status" id="newsletterStatus" role="status" aria-live="polite"></p>
+    </div>
+  </section>
+
+</main>
+
+<!-- ===== FOOTER ===== -->
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <div class="footer-brand">
+      <span class="logo-mark" aria-hidden="true">
+        <svg viewBox="0 0 40 24" width="30" height="18">
+          <circle cx="10" cy="12" r="9.5" fill="none" stroke="currentColor" stroke-width="2"/>
+          <circle cx="30" cy="12" r="9.5" fill="none" stroke="currentColor" stroke-width="2"/>
+          <line x1="19.5" y1="12" x2="20.5" y2="12" stroke="currentColor" stroke-width="2"/>
+        </svg>
+      </span>
+      <p>LUMEN Ótica<br><small>Cada detalhe em foco.</small></p>
+    </div>
+
+    <div class="footer-col">
+      <h4>Loja</h4>
+      <a href="#colecoes">Coleções</a>
+      <a href="#">Óculos de sol</a>
+      <a href="#">Lentes de contato</a>
+    </div>
+    <div class="footer-col">
+      <h4>Suporte</h4>
+      <a href="#">Trocas e devoluções</a>
+      <a href="#processo">Como funciona</a>
+      <a href="#contato">Fale conosco</a>
+    </div>
+    <div class="footer-col">
+      <h4>Institucional</h4>
+      <a href="#">Sobre a LUMEN</a>
+      <a href="#">Política de privacidade</a>
+      <a href="#">Termos de uso</a>
+    </div>
+  </div>
+  <div class="wrap footer-bottom">
+    <p>© 2026 LUMEN Ótica. Todos os direitos reservados.</p>
+    <p class="footer-note">Site de demonstração — marca e produtos fictícios.</p>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script src="script.js"></script>
+</body>
+</html>
